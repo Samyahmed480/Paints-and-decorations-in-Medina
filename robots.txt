@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://exquisite-salamander-da357c.netlify.app/sitemap.xml
